@@ -1,0 +1,113 @@
+@import url("https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;700;700&display=swap");
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+  padding-top: 70px;
+  transition: background 0.5s, color 0.5s;
+}
+
+section {
+  padding: 70px 0;
+}
+
+.hero {
+  background: url('home_bg.jpeg') center/cover no-repeat;
+  color: white;
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+.hero p {
+  font-size: 1.5rem;
+}
+
+.hero .btn {
+  margin-top: 15px;
+}
+
+body.dark {
+  background-color: #121212;
+  color: #eee;
+}
+
+body.dark .bg-light {
+  background-color: #1e1e1e !important;
+  color: #eee;
+}
+
+body.dark .card {
+  background-color: #1e1e1e;
+  color: #eee;
+}
+
+body.dark .testimonial {
+  background-color: #2a2a2a;
+}
+
+#topBtn {
+  display: none;
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  padding: 10px 15px;
+  background: black;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  z-index: 99;
+}
+
+img {
+  border-radius: 10px;
+}
+
+.price {
+  font-weight: bold;
+  color: #e74c3c;
+}
+
+.testimonial {
+  border-radius: 10px;
+}
+.person_1 img{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    
+}
+.person_2 img{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    
+}
+.person_3 img{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    
+}
+#contact form {
+  background: url('op.jpg') center/cover no-repeat;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+#contact{
+  background: url('po.jpg') center/cover no-repeat;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
